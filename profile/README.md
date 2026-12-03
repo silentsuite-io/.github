@@ -23,3 +23,7 @@
   <a href="https://github.com/silent-suite/silentsuite/blob/main/CONTRIBUTING.md">Contribute</a> ·
   <a href="https://silentsuite.io/security">Security and vulnerability reporting</a>
 </p>
+
+<p align="center">
+  <a href="https://njump.me/npub1zuusadlzq6vehhaqhqpup0mhnx70q9cnf9hs48t79g6qn4wpg2eqsy8m35">Follow on Nostr</a>
+</p>
