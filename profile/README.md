@@ -6,7 +6,7 @@
 
 <h1 align="center">SilentSuite</h1>
 
-<p align="center">Open-source, end-to-end encrypted sync for calendars, contacts, and tasks.</p>
+<p align="center">Open-source, end-to-end encrypted sync for calendars, contacts, tasks, and notes.</p>
 
 <p align="center">
   <a href="https://silentsuite.io">
@@ -30,12 +30,14 @@
   <a href="https://silentsuite.io/security">Security and vulnerability reporting</a>
 </p>
 
+<p align="center">
 <picture>
   <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silentsuite-io/silentsuite/main/.github/assets/tools-mobile-dark.png" />
   <source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/silentsuite-io/silentsuite/main/.github/assets/tools-mobile-light.png" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silentsuite-io/silentsuite/main/.github/assets/tools-dark.png" />
   <img src="https://raw.githubusercontent.com/silentsuite-io/silentsuite/main/.github/assets/tools-light.png" alt="Calendar with week and month views, tasks that sync to your phone, Markdown notes and favorite contacts" width="100%" />
 </picture>
+</p>
 
 <p align="center">
   <a href="https://njump.me/npub1zuusadlzq6vehhaqhqpup0mhnx70q9cnf9hs48t79g6qn4wpg2eqsy8m35">Follow on Nostr</a>
