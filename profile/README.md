@@ -7,6 +7,7 @@
 <h1 align="center">SilentSuite</h1>
 
 <p align="center">Open-source, end-to-end encrypted sync for calendars, contacts, tasks, and notes.</p>
+<p align="center"><a href="https://app.silentsuite.io/signup">Sign up for the free plan</a>. No card or time limit.</p>
 
 <p align="center">
   <a href="https://silentsuite.io">
